@@ -3,7 +3,7 @@ aws
 # azure
 
 [aws]
-3.87.96.251
+54.242.99.88
 
 [aws:vars]
 ansible_ssh_user=ubuntu
